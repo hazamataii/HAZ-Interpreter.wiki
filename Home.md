@@ -1,1 +1,1 @@
-Welcome to the HAZ-Interpreter wiki!
+# Welcome to the HAZ-Interpreter wiki!
